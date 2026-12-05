@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Team Task/Team Task.vcxproj" Id="f141bb2d-821c-4145-877d-14efef7b6c3d" />
+</Solution>
