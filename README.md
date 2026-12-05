@@ -1,0 +1,2 @@
+# Parking-Lot
+ECE 170 GROUP PROJECT
